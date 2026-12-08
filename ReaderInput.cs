@@ -22,7 +22,7 @@ namespace AOC
         {
             //Per recuperare il sessionId, aprire devTools dal browser (F12), Applicazion - Memoria - Cookie - https://adventofcode.com - copiare il valore del "session"
             string input;
-            var fileName = Path.Combine("C:\\Users\\s.cecere\\source\\repos\\AOC\\AOC\\Input\\", $"{year}\\day{day}.txt");
+            var fileName = Path.Combine("C:\\AdventOfCode\\saveR10\\AdventOfCode\\Input\\", $"{year}\\day{day}.txt");
             if (!File.Exists(fileName))
             {
                 Uri uri = new Uri($"https://adventofcode.com/{year}/day/{day}/input");
@@ -43,7 +43,7 @@ namespace AOC
 
         public string TestText(int year, int day)
         {
-            var fileName = Path.Combine("C:\\Users\\s.cecere\\source\\repos\\AOC\\AOC\\Test\\", $"{year}\\day{day}.txt");
+            var fileName = Path.Combine("C:\\AdventOfCode\\saveR10\\AdventOfCode\\Test\\", $"{year}\\day{day}.txt");
 
             if (File.Exists(fileName))
             {
@@ -58,7 +58,7 @@ namespace AOC
 
         public IEnumerable<string> TestLines(int year, int day)
         {
-            var fileName = Path.Combine("C:\\Users\\s.cecere\\source\\repos\\AOC\\AOC\\Test\\", $"{year}\\day{day}.txt");
+            var fileName = Path.Combine("C:\\AdventOfCode\\saveR10\\AdventOfCode\\Test\\", $"{year}\\day{day}.txt");
 
             if (File.Exists(fileName))
             {
@@ -71,12 +71,11 @@ namespace AOC
             }
 
         }
-        public string test = @"3   4
-4   3
-2   5
-1   3
-3   9
-3   3";
+        public string test = @"Seed: abcde
+Password start: 60
+Password length: 8";
+
+
 
     }
 }

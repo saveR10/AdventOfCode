@@ -324,7 +324,7 @@ namespace AOC.SearchAlghoritmhs
         public static List<string> SearchFolder(TypologyEnum? typology = null, ResolutionEnum? resolution = null)
         {
             var interestedClasses = new List<string>();
-            var baseFolder = "C:\\Users\\s.cecere\\source\\repos\\AOC\\AOC\\Sources\\";
+            var baseFolder = "C:\\AdventOfCode\\saveR10\\AdventOfCode\\Sources\\";
 
             try
             {

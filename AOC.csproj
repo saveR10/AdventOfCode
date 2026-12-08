@@ -217,6 +217,7 @@
     <Compile Include="Sources\2018\Day1.cs" />
     <Compile Include="Sources\2019\Day3.cs" />
     <Compile Include="Sources\2019\Day1.cs" />
+    <Compile Include="Sources\2020\Day2.cs" />
     <Compile Include="Sources\2020\Day1.cs" />
     <Compile Include="Sources\2021\Day1.cs" />
     <Compile Include="Sources\2022\Day2.cs" />
@@ -285,6 +286,17 @@
     <Compile Include="Sources\2025\Day3.cs" />
     <Compile Include="Sources\2025\Day2.cs" />
     <Compile Include="Sources\2025\Day1.cs" />
+    <Compile Include="Sources\2026\Day7.cs" />
+    <Compile Include="Sources\2026\Day8.cs" />
+    <Compile Include="Sources\2026\Day9.cs" />
+    <Compile Include="Sources\2026\Day10.cs" />
+    <Compile Include="Sources\2026\Day11.cs" />
+    <Compile Include="Sources\2026\Day12.cs" />
+    <Compile Include="Sources\2026\Day6.cs" />
+    <Compile Include="Sources\2026\Day5.cs" />
+    <Compile Include="Sources\2026\Day4.cs" />
+    <Compile Include="Sources\2026\Day3.cs" />
+    <Compile Include="Sources\2026\Day2.cs" />
     <Compile Include="Sources\2026\Day1.cs" />
     <Compile Include="Utilities\Math\LinearSolver.cs" />
     <Content Include="icon.jpg" />
@@ -502,6 +514,7 @@
     <Content Include="Test\2025\day7.txt" />
     <Content Include="Test\2025\day8.txt" />
     <Content Include="Test\2025\day9.txt" />
+    <Content Include="Test\2026\day1.txt" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
